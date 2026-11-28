@@ -65,6 +65,7 @@ Fuliang Li (李福亮), Professor of Northeastern University. I obtained my Bach
 - ConfigTransLE: Large Language Models Enhanced Network Configuration Translation. Naigong Zheng, **Fuliang Li#**, Bocheng Liang, Yu Yang, Chenyang Liu,  Chengxi Gao, Xingwei Wang, Jiannong Cao.  *IEEE/ACM Transactions on Networking*. [CCF A] 
 - A Unified Framework for High-Accuracy and Memory-Efficient Per-Flow Cardinality Measurement. Kejun Guo, **Fuliang Li**#, Yunjie Zhang, Haorui Wan, Jiaxing Shen, Xingwei Wang, Jiannong Cao. *IEEE/ACM Transactions on Networking*. [CCF A] 
 - A Unified Configuration Framework for Heterogeneous Sketches. **Fuliang Li**, Kejun Guo, Yuting Liu, Jiaxing Shen, Xingwei Wang, Jiannong Cao. *IEEE/ACM Transactions on Networking*. [CCF A] 
+- Memory-Assisted ZeRO-3 for Efficient Collective Communication. Chenyang Hei, **Fuliang Li#**, Yang Liu, Xiuzhu Sha, Chengxi Gao, Xingwei Wang, Jiannong Cao. *IEEE Transactions on Computers*. [CCF A] 
 - RTB+: Efficiently Mining Configuration-Routing Causality for Heterogeneous Routers. Bocheng Liang,  **Fuliang Li#**, Tangzheng Xie, Zhenbei Guo, Haozhi Lang, Qiang He, Chengxi Gao, Xingwei Wang, Jiannong Cao. *IEEE Transactions on Computers*. [CCF A] 
 - Adaptive Level-Aware Sketch for Efficient Traffic Measurement in Software Switches. **Fuliang Li#**, Kejun Guo, Yuting Liu, Jiaxing Shen, Xingwei Wang, Jiannong Cao. *IEEE Transactions on Computers*. [CCF A] 
 - AutoNet: A Two-Stage Router Configuration Recommendation Framework Integrating Structured Semantic Modeling and Constraint Solving. Chunyuan Liu, Zhengxin Hua, **Fuliang Li#**, Lei Yang, Qiang He, Xingwei Wang, Jiannong Cao. *IEEE Transactions on Computers*. [CCF A] 
@@ -170,7 +171,7 @@ Fuliang Li (李福亮), Professor of Northeastern University. I obtained my Bach
 - 华为公司合作项目、网络验证智库（配置综合与DSL）项目、2023.07-2024.07、项目负责人
 - 华为公司合作项目、基于网络意图的配置自动生成技术合作项目、2020.08-2021.08、项目负责人
 - 华为公司合作项目、路由意图&配置综合技术合作项目、2018.12-2019.12、项目负责人
-- 字节跳动合作项目、面向vRDMA网络的故障定位与自愈技术研究与应用合作协议、2026.04-2027.04、项目负责人
+- 字节跳动合作项目、面向vRDMA网络的故障定位与自愈技术研究与应用、2026.04-2027.04、项目负责人
 - 字节跳动合作项目、基于交换机INT技术的高性能监控和智能故障定位与恢复系统的研究与应用、2023.03-2024.08、项目负责人
 - 蚂蚁集团合作项目、高性能异构集合通信优化与协同调度技术、2025.03-2026.03、项目负责人
 - 阿里巴巴合作项目、基于模糊测试的可编程数据平面错误检测、2023.04-2024.04、项目负责人

@@ -54,49 +54,82 @@ Fuliang Li (李福亮), Professor of Northeastern University. I obtained my Bach
 
 #indicates corresponding author.
 
-<h3><strong>2026</strong></h3>
+<h3><strong>2027</strong></h3>
+
+- GenServe: Request-Centric Disaggregated Serving for Mixed LLM  Workloads.  Chenyang Hei, **Fuliang Li#**, Qi Liu, Junhang Li, Congcong Miao, Chengxi Gao, Xiuzhu Sha, Haorui Wan, Peiyan Zou, Yongqiang Lu, Dengke Zhang, Xingwei Wang. ***ACM SIGPLAN Annual Symposium on Principles and  Practice of Parallel Programming (PPoPP 2027) .*****[CCF A，东北大学首篇]** 
+
+- VeriCCL: Verification-Guided Scheduling for Collective Communication. Chenyang Hei, **Fuliang Li#**, Donglin Zheng, Chengxi Gao, Tongrui Liu, Xiuzhu Sha, Haorui Wan, Xingwei Wang. ***ACM SIGPLAN Annual Symposium on Principles and  Practice of Parallel Programming (PPoPP 2027) .*****[CCF A]** 
+
+- Accelerating Stateful Network Applications with Performance Prediction on SoC SmartNICs. Shaoke Xi, Jiaqi Gao#, **Fuliang Li#**, Minlan Yu, Ennan Zhai. The European Conference on Computer Systems (EuroSys 2027). [CCF A]
+
+- HeteServe: Taming Resource Inversion for Disaggregated LLM Serving over Heterogeneous GPU Clusters. Chenyang Hei, **Fuliang Li#**, Junhang Li, Qi Liu, Tongrui Liu, Haorui Wan, Peiyan Zou, Yongqian Lu, Xingwei Wang. <i> IEEE International Conference on Computer Communications (INFOCOM 2027). </i> [CCF A]
+
+- Towards Routing- and Distribution-Agnostic Per-Flow Spread Measurement in Bounded Memory. Kejun Guo, **Fuliang Li#**, Yue Liu, Lingkai Wang, Hexuan Yin,  Chenyang Hei, Jiaxing Shen, Xingwei Wang. <i> IEEE International Conference on Computer Communications (INFOCOM 2027). </i> [CCF A]
+
+- TEMPO: Order-Aware Network Configuration Repair via SMT Synthesis. Minglong Li, Qiang He, Bocheng Liang, Chenyang Hei, **Fuliang Li**. <i> IEEE International Conference on Computer Communications (INFOCOM 2027). </i> [CCF A]
+
+- SwiftCF: Toward Efficient Per-Flow Cardinality Measurement via Unpromising Flow Filtering. **Kejun Guo**, Hexuan Yin, Yue Liu, Lingkai Wang, Jiaxing Shen. IEEE International Conference on Computer Communications (INFOCOM 2027). [CCF A]
+
+
+  <h3><strong>2026</strong></h3>
 
 - HeteCCL: Synthesizing Near-Optimal Collective Communication Schedules for Heterogeneous GPU Clusters. Chenyang Hei, **Fuliang Li#**, Jiayi Li, Jiamin Cao, Chengxi Gao, Xiuzhu Sha, Tongrui Liu, Dengke Zhang, Ennan Zhai, Xingwei Wang. ***The USENIX Symposium on Network Systems Design and Implementation  (NSDI 2026).*** **[CCF A，东北大学首篇]** 
-- GenServe: Request-Centric Disaggregated Serving for Mixed LLM  Workloads.  Chenyang Hei, **Fuliang Li#**, Qi Liu, Junhang Li, Congcong Miao, Chengxi Gao, Xiuzhu Sha, Haorui Wan, Peiyan Zou, Yongqiang Lu, Dengke Zhang, Xingwei Wang. ***ACM SIGPLAN Annual Symposium on Principles and  Practice of Parallel Programming (PPoPP 2027) .*****[CCF A，东北大学首篇]** 
-- VeriCCL: Verification-Guided Scheduling for Collective Communication. Chenyang Hei, **Fuliang Li#**, Donglin Zheng, Chengxi Gao, Tongrui Liu, Xiuzhu Sha, Haorui Wan, Xingwei Wang. ***ACM SIGPLAN Annual Symposium on Principles and  Practice of Parallel Programming (PPoPP 2027) .*****[CCF A]** 
-- HeteServe: Taming Resource Inversion for Disaggregated LLM Serving over Heterogeneous GPU Clusters. Chenyang Hei, **Fuliang Li#**, Junhang Li, Qi Liu, Tongrui Liu, Haorui Wan, Peiyan Zou, Yongqian Lu, Xingwei Wang. <i> IEEE International Conference on Computer Communications (INFOCOM 2027). </i> [CCF A]
-- Towards Routing- and Distribution-Agnostic Per-Flow Spread Measurement in Bounded Memory. Kejun Guo, **Fuliang Li#**, Yue Liu, Lingkai Wang, Hexuan Yin,  Chenyang Hei, Jiaxing Shen, Xingwei Wang. <i> IEEE International Conference on Computer Communications (INFOCOM 2027). </i> [CCF A]
-- TEMPO: Order-Aware Network Configuration Repair via SMT Synthesis. Minglong Li, Qiang He, Bocheng Liang, Chenyang Hei, **Fuliang Li**. <i> IEEE International Conference on Computer Communications (INFOCOM 2027). </i> [CCF A]
-- SwiftCF: Toward Efficient Per-Flow Cardinality Measurement via Unpromising Flow Filtering. **Kejun Guo**, Hexuan Yin, Yue Liu, Lingkai Wang, Jiaxing Shen. IEEE International Conference on Computer Communications (INFOCOM 2027). [CCF A]
-- Accelerating Stateful Network Applications with Performance Prediction on SoC SmartNICs. Shaoke Xi, Jiaqi Gao#, **Fuliang Li#**, Minlan Yu, Ennan Zhai. The European Conference on Computer Systems (EuroSys 2027). [CCF A]
+
 - ConnSched: Selective Connection Offloading Framework for Accelerating Stateful NFs with DPU. Songlin Chen, **Fuliang Li#**, Qin Chen, Chengxi Gao, Man Hou, Jiaxing Shen. <i> IEEE International Conference on Computer Communications (INFOCOM 2026). </i> [CCF A]
+
 - One-Sketch: A Unified Framework for Per-Flow Cardinality Measurement with Flexible Bias Control. Kejun Guo, **Fuliang Li#**, Jiaxing Shen, Haorui Wan, Songlin Chen, Man Hou. <i> IEEE International Conference on Computer Communications (INFOCOM 2026). </i> [CCF A]
-- An O(E) Path Planner for SR-Driven Lightweight Network-wide Telemetry with IP-in-IP at Scale. Qianchen Yuan, **Fuliang Li#**, Hao Li, Tian Pan, Xingwei Wang, Jiannong Cao. *IEEE/ACM Transactions on Networking*. [CCF A] 
-- Canvas+: Scalable Collective Communication Scheduling for Large-Scale GPU Clusters. Chenyang Hei, **Fuliang Li#**, Donglin Zheng, Yi Zhao, Chengxi Gao,  Ziming Li, Xiuzhu Sha, Tongrui Liu, Haorui Wan, Xingwei Wang, Jiannong Cao. *IEEE/ACM Transactions on Networking*. [CCF A] 
-- ConfigTransLE: Large Language Models Enhanced Network Configuration Translation. Naigong Zheng, **Fuliang Li#**, Bocheng Liang, Yu Yang, Chenyang Liu,  Chengxi Gao, Xingwei Wang, Jiannong Cao.  *IEEE/ACM Transactions on Networking*. [CCF A] 
-- A Unified Framework for High-Accuracy and Memory-Efficient Per-Flow Cardinality Measurement. Kejun Guo, **Fuliang Li**#, Yunjie Zhang, Haorui Wan, Jiaxing Shen, Xingwei Wang, Jiannong Cao. *IEEE/ACM Transactions on Networking*. [CCF A] 
-- A Unified Configuration Framework for Heterogeneous Sketches. **Fuliang Li**, Kejun Guo, Yuting Liu, Jiaxing Shen, Xingwei Wang, Jiannong Cao. *IEEE/ACM Transactions on Networking*. [CCF A] 
-- Memory-Assisted ZeRO-3 for Efficient Collective Communication. Chenyang Hei, **Fuliang Li#**, Yang Liu, Xiuzhu Sha, Chengxi Gao, Xingwei Wang, Jiannong Cao. *IEEE Transactions on Computers*. [CCF A] 
-- RTB+: Efficiently Mining Configuration-Routing Causality for Heterogeneous Routers. Bocheng Liang,  **Fuliang Li#**, Tangzheng Xie, Zhenbei Guo, Haozhi Lang, Qiang He, Chengxi Gao, Xingwei Wang, Jiannong Cao. *IEEE Transactions on Computers*. [CCF A] 
-- Adaptive Level-Aware Sketch for Efficient Traffic Measurement in Software Switches. **Fuliang Li#**, Kejun Guo, Yuting Liu, Jiaxing Shen, Xingwei Wang, Jiannong Cao. *IEEE Transactions on Computers*. [CCF A] 
-- AutoNet: A Two-Stage Router Configuration Recommendation Framework Integrating Structured Semantic Modeling and Constraint Solving. Chunyuan Liu, Zhengxin Hua, **Fuliang Li#**, Lei Yang, Qiang He, Xingwei Wang, Jiannong Cao. *IEEE Transactions on Computers*. [CCF A] 
-- A Graph Attention-Enhanced Deep Reinforcement Learning Framework for Dynamic Service Function Chains Orchestration. Chuangchuang Zhang, Haodong Li, Qiang He, **Fuliang Li**, Xingwei Wang,  Kaifa Zheng, Ammar Hawbani, Keping Yu, Lv,  Li Xu.  *IEEE Transactions on Mobile Computing*. [CCF A] 
-- AI-Enabled Intelligent Defense for Link Flooding Attacks in Software Defined Networks. Qiang He, Quanwei Li, Chuangchuang Zhang, **Fuliang Li**, Xingwei Wang, Chi Xu, Ammar Hawbani, Keping Yu. IEEE *Transactions on Computers*. [CCF A] 
-- Automatic Sketch-Oriented Compiler for Query-driven Network Telemetry. Jinbo Sun, Haifeng Sun, Qun Huang,  Wei Wang, Jiaheng Li, **Fuliang Li**, Yungang Bao, Xin Yao, Gong Zhang.  *IEEE/ACM Transactions on Networking*. [CCF A] 
-- Robust SFC Placement in Next Generation Multi-Domain IoT Networks Under Resource Demand Uncertainty. Chuangchuang Zhang, Qiang He, **Fuliang Li**, Xingwei Wang, Wei Qian, Junxin Chen, Kaifa Zheng, Ammar Hawbani, Keping Yu. *IEEE Transactions on Mobile Computing*. [CCF A] 
-- PreConfig: A Unified Language Model Framework for Network Configuration Automation. **Fuliang Li**, Bocheng Liang, Haozhi Lang, Jiajie Zhang, Jiaxing Shen, Chengxi Gao, Xingwei Wang. *IEEE Transactions on Cognitive Communications and Networking*. [CCF B] 
+
 - VeriTrans: Semantic-Aware Network Configuration Translation via Intermediate Representation. Wanqing Liu+, Chunyuan Liu+, **Fuliang Li#**, Naigong Zheng, Chengxi Gao, Xingwei Wang.  *IEEE International Conference on Network Protocols (ICNP 2026)*. [CCF B，清华大学A类]
+
+- An O(E) Path Planner for SR-Driven Lightweight Network-wide Telemetry with IP-in-IP at Scale. Qianchen Yuan, **Fuliang Li#**, Hao Li, Tian Pan, Xingwei Wang, Jiannong Cao. *IEEE/ACM Transactions on Networking*. [CCF A] 
+
+- Canvas+: Scalable Collective Communication Scheduling for Large-Scale GPU Clusters. Chenyang Hei, **Fuliang Li#**, Donglin Zheng, Yi Zhao, Chengxi Gao,  Ziming Li, Xiuzhu Sha, Tongrui Liu, Haorui Wan, Xingwei Wang, Jiannong Cao. *IEEE/ACM Transactions on Networking*. [CCF A] 
+
+- ConfigTransLE: Large Language Models Enhanced Network Configuration Translation. Naigong Zheng, **Fuliang Li#**, Bocheng Liang, Yu Yang, Chenyang Liu,  Chengxi Gao, Xingwei Wang, Jiannong Cao.  *IEEE/ACM Transactions on Networking*. [CCF A] 
+
+- A Unified Framework for High-Accuracy and Memory-Efficient Per-Flow Cardinality Measurement. Kejun Guo, **Fuliang Li**#, Yunjie Zhang, Haorui Wan, Jiaxing Shen, Xingwei Wang, Jiannong Cao. *IEEE/ACM Transactions on Networking*. [CCF A] 
+
+- A Unified Configuration Framework for Heterogeneous Sketches. **Fuliang Li**, Kejun Guo, Yuting Liu, Jiaxing Shen, Xingwei Wang, Jiannong Cao. *IEEE/ACM Transactions on Networking*. [CCF A] 
+
+- Memory-Assisted ZeRO-3 for Efficient Collective Communication. Chenyang Hei, **Fuliang Li#**, Yang Liu, Xiuzhu Sha, Chengxi Gao, Xingwei Wang, Jiannong Cao. *IEEE Transactions on Computers*. [CCF A] 
+
+- RTB+: Efficiently Mining Configuration-Routing Causality for Heterogeneous Routers. Bocheng Liang,  **Fuliang Li#**, Tangzheng Xie, Zhenbei Guo, Haozhi Lang, Qiang He, Chengxi Gao, Xingwei Wang, Jiannong Cao. *IEEE Transactions on Computers*. [CCF A] 
+
+- Adaptive Level-Aware Sketch for Efficient Traffic Measurement in Software Switches. **Fuliang Li#**, Kejun Guo, Yuting Liu, Jiaxing Shen, Xingwei Wang, Jiannong Cao. *IEEE Transactions on Computers*. [CCF A] 
+
+- AutoNet: A Two-Stage Router Configuration Recommendation Framework Integrating Structured Semantic Modeling and Constraint Solving. Chunyuan Liu, Zhengxin Hua, **Fuliang Li#**, Lei Yang, Qiang He, Xingwei Wang, Jiannong Cao. *IEEE Transactions on Computers*. [CCF A] 
+
+- A Graph Attention-Enhanced Deep Reinforcement Learning Framework for Dynamic Service Function Chains Orchestration. Chuangchuang Zhang, Haodong Li, Qiang He, **Fuliang Li**, Xingwei Wang,  Kaifa Zheng, Ammar Hawbani, Keping Yu, Lv,  Li Xu.  *IEEE Transactions on Mobile Computing*. [CCF A] 
+
+- AI-Enabled Intelligent Defense for Link Flooding Attacks in Software Defined Networks. Qiang He, Quanwei Li, Chuangchuang Zhang, **Fuliang Li**, Xingwei Wang, Chi Xu, Ammar Hawbani, Keping Yu. IEEE *Transactions on Computers*. [CCF A] 
+
+- Automatic Sketch-Oriented Compiler for Query-driven Network Telemetry. Jinbo Sun, Haifeng Sun, Qun Huang,  Wei Wang, Jiaheng Li, **Fuliang Li**, Yungang Bao, Xin Yao, Gong Zhang.  *IEEE/ACM Transactions on Networking*. [CCF A] 
+
+- Robust SFC Placement in Next Generation Multi-Domain IoT Networks Under Resource Demand Uncertainty. Chuangchuang Zhang, Qiang He, **Fuliang Li**, Xingwei Wang, Wei Qian, Junxin Chen, Kaifa Zheng, Ammar Hawbani, Keping Yu. *IEEE Transactions on Mobile Computing*. [CCF A] 
+
+- PreConfig: A Unified Language Model Framework for Network Configuration Automation. **Fuliang Li**, Bocheng Liang, Haozhi Lang, Jiajie Zhang, Jiaxing Shen, Chengxi Gao, Xingwei Wang. *IEEE Transactions on Cognitive Communications and Networking*. [CCF B] 
+
 - ChatGosen: A Network Configuration Synthesis Approach with Semantic-Computation Decoupling. Chunyuan Liu+, Zhaokun Tan+, **Fuliang Li#**, Bocheng Liang, Jiaxing Shen, Lei Yang, Xingwei Wang. <i> IEEE/ACM International Symposium on Quality of Service (IWQoS 2026). </i>  [CCF B]
+
 - UPServe: Backend Agnostic Proxy for Black-box Heterogeneous LLM Scheduling. Haorui Wan, Chenyang Hei, **Fuliang Li#**, Chengxi Gao, Yuhan Jia, Tongrui Liu, Xingwei Wang. <i> IEEE/ACM International Symposium on Quality of Service (IWQoS 2026). </i>  [CCF B]
+
 - Duet: Towards Efficient and Accurate Sketch-Based Measurement on DPUs. Yang Wu+, Songlin Chen+, **Fuliang Li#**, Man Hou, Jiaxing Sheng, Xingwei Wang. <i> IEEE/ACM International Symposium on Quality of Service (IWQoS 2026). </i>  [CCF B]
+
 - DistSRE: Synthesizing Runtime Executions with Automated Co-Optimization for Distributed LLM Training. Xiuzhu Sha+, Chenyang Hei+, **Fuliang Li#**, Chengxi Gao, Rongfei Zeng, Xingwei Wang. <i> IEEE/ACM International Symposium on Quality of Service (IWQoS 2026). </i>  [CCF B]
+
 - ELSPR: Evaluator LLM Training Data Self-Purification on Non-Transitive Preferences via Tournament Graph Reconstruction. Yan Yu, Yilun Liu, Minggui He, Shimin Tao, Weibin Meng, Xinhua Yang, Li Zhang, Hongxia Ma, Dengye Li, Daimeng Wei, Boxing Chen, **Fuliang Li#**. *AAAI Conference on Artificial Intelligence (AAAI-26)*. [CCF A] 
 
 <h3><strong>2025</strong></h3> 
 
 - ResCCL: Resource-Efficient Scheduling for Collective  Communication. Tongrui Liu+, Chenyang Hei+, **Fuliang Li#**, Chengxi Gao, Jianmin Cao, Tianshu Wang, Ennan Zhai, Xingwei Wang. ***ACM Special Interest Group on Data Communication (SIGCOMM 2025)***.  **[CCF A，东北大学首篇]** 
-- NetKG: Synthesizing Interpretable Network Router Configurations with Knowledge Graph. Zhenbei Guo, **Fuliang Li#**, Peng Zhang, Xingwei Wang, Jiannong Cao. <i>  IEEE Transactions on Computers (TC). </i> [CCF A] 
-- FSA-Hash: Flow-Size-Aware Sketch Hashing for Software Switches. **Fuliang Li**, Kejun Guo, Yiming Lv, Jiaxing Shen, Yuting Liu, Xingwei Wang, Jiannong Cao.  <i>  IEEE Transactions on Computers (TC). </i> [CCF A] 
+- Minder: Faulty Machine Detection for Large-scale Distributed Model Training. Yangtao Deng, Xiang Shi, Zhuo Jiang, Xingjian Zhang, Lei Zhang, Zhang Zhang, Bo Li, Zuquan Song, Hang Zhu, Gaohong Liu, **Fuliang Li**, Shuguang Wang, Haibin Lin, Jianxi Ye, Minlan Yu. ***USENIX Symposium on Networked Systems Design and Implementation (NSDI 2025)*.  [CCF A]**
 - RA-Sketch: A Unified Framework for Rapid and Accurate Sketch Configurations. Kejun Guo, **Fuliang Li#**, Yuting Liu, Jiaxing Shen, Xingwei Wang. ***IEEE International Conference on Network Protocols (ICNP 2025)* .  [CCF B，清华大学A类，唯一最佳论文]**
 - MEC-Sketch: Memory-Efficient Per-Flow Cardinality Measurement in High-Speed Networks. Kejun Guo, **Fuliang Li#**, Yunjie Zhang, Haorui Wan, Jiaxing Shen, Xingwei Wang. *IEEE International Conference on Network Protocols (ICNP 2025)*. [CCF B，清华大学A类]
-- TuCCL: Tailored and Unified Configuration Optimizations for High-Performance Collective Communication Library. Ziming Li, Chenyang Hei, **Fuliang Li#**, Tongrui Liu, Chengxi Gao, Xiuzhu Sha, Xingwei Wang. *IEEE International Conference on Network Protocols (ICNP 2025)*. [CCF B，清华大学A类][<A href="https://github.com/Fuliang-Li/Fuliang-Li.github.io/blob/main/docs/TuCCL.pdf" target="_blank">pdf</A>]
+- TuCCL: Tailored and Unified Configuration Optimizations for High-Performance Collective Communication Library. Ziming Li, Chenyang Hei, **Fuliang Li#**, Tongrui Liu, Chengxi Gao, Xiuzhu Sha, Xingwei Wang. *IEEE International Conference on Network Protocols (ICNP 2025)*. [CCF B，清华大学A类][pdf]
 - Canvas: Scalable Collective Communication Scheduling for Large-Scale GPU Clusters. Chenyang Hei, Yi Zhao, **Fuliang Li#**, Chengxi Gao, Tongrui Liu, Xiuzhu Sha, Xingwei Wang. *IEEE International Conference on Network Protocols (ICNP 2025)*. [CCF B，清华大学A类]
 - MAZ3: Memory-Assisted ZeRO-3 for Efficient Collective Communication. Yang Liu+, Chenyang Hei+, **Fuliang Li#**, Chengxi Gao, Xingwei Wang. *IEEE International Conference on Network Protocols (ICNP 2025)*. [CCF B，清华大学A类]
+- NetKG: Synthesizing Interpretable Network Router Configurations with Knowledge Graph. Zhenbei Guo, **Fuliang Li#**, Peng Zhang, Xingwei Wang, Jiannong Cao. <i>  IEEE Transactions on Computers (TC). </i> [CCF A] 
+- FSA-Hash: Flow-Size-Aware Sketch Hashing for Software Switches. **Fuliang Li**, Kejun Guo, Yiming Lv, Jiaxing Shen, Yuting Liu, Xingwei Wang, Jiannong Cao.  <i>  IEEE Transactions on Computers (TC). </i> [CCF A] 
 - INT-Source: Topology-adaptive In-band Network-wide Telemetry. <b>Fuliang Li</b>, Qianchen Yuan,  Yuhua Lai, Zhenbei Guo, Elliott Wen, Tian Pan, Xingwei Wang, and Jiannong Cao. <i> IEEE/ACM Transactions on Networking (TON)</i> .  [CCF A] 
 - RTQS: Real-Time flow Fairness Queue Scheduling Policy on Router Devices. Hong Zhang, Zhenge Xu, Feixue Han, **Fuliang Li#**, Qing Li. *Computer Networks*. [CCF B]
 - SCC: Synchronization Congestion Control for Multi-tenant Learning over Geo-distributed Clouds. Chengxi Gao, **Fuliang Li**, Kejiang Ye, Yang Wang, Pengfei Wang, Xingwei Wang, Cheng-Zhong Xu. <i>  IEEE Transactions on Computers (TC). </i> [CCF A] 
@@ -113,6 +146,9 @@ Fuliang Li (李福亮), Professor of Northeastern University. I obtained my Bach
 
 <h3><strong>2024</strong></h3>
 
+- AutoSketch: Automatic Sketch-Oriented Compiler for Query-driven Network Telemetry. Haifeng Sun, Qun Huang, Jinbo Sun, Wei Wang, Jiaheng Li, **Fuliang Li**, Yungang Bao, Xin Yao, Gong Zhang. ***USENIX Symposium on Networked Systems Design and Implementation (NSDI 2024)*.  [CCF A]** [<A href="https://www.usenix.org/system/files/nsdi24-sun.pdf" target="_blank">pdf</A>]
+- Effective Network-Wide Traffic Measurement: A Lightweight Distributed Sketch Deployment. <b>Fuliang Li</b>, Kejun Guo, Jiaxing Shen, and Xingwei Wang. <i> IEEE International Conference on Computer Communications (INFOCOM 2024). </i>  [CCF A] [<A href="https://shenjiaxing.github.io/pdf/effectiveli2023.pdf" target="_blank">pdf</A>].
+- ConfigTrans: Network Configuration Translation Based on Large Language Models and Constraint Solving. Naigong Zheng, **Fuliang Li#**, Ziming Li, Yu Yang, Yimo Hao, Chenyang Liu, Xingwei Wang. *IEEE International Conference on Network Protocols (ICNP 2024)*.   [CCF B，清华大学A类]
 - Distributed Sketch Deployment for Software Switches. Kejun Guo, <b>Fuliang Li#</b>,  Jiaxing Shen,  Xingwei Wang and Jiannong Cao. <i>  IEEE Transactions on Computers (TC). </i> [CCF A] 
 - Performance Characteristics and Guidelines of Offloading Middleboxes onto BlueField-2 DPU.  <b>Fuliang Li</b>, Qin Chen, Jiaxing Shen,  Xingwei Wang, Jiannong Cao. <i>  IEEE Transactions on Computers (TC). </i> [CCF A] 
 - AutoSRv6: Configuration Synthesis for Segment Routing over IPv6. Bocheng Liang, **Fuliang Li#**, Naigong Zheng, Xingwei Wang, Jiannong Cao. *IEEE Journal on Selected Areas in Communications (JSAC)*. [CCF A]
@@ -121,13 +157,9 @@ Fuliang Li (李福亮), Professor of Northeastern University. I obtained my Bach
 - Learning-Based Sketch for Adaptive and High-Performance Network Measurement. <b>Fuliang Li</b>, Yiming Lv, Yangsheng Yan, Chengxi Gao, Xingwei Wang, and Jiannong Cao. <i> IEEE/ACM Transactions on Networking (TON), vol. 32, no. 3, pp. 2571-2585. </i> [CCF A] [<A href="https://ieeexplore.ieee.org/abstract/document/10436630" target="_blank">pdf</A>].
 - Distributed Program Deployment for Resource-aware Programmable Switches. <b>Fuliang Li</b>, Songlin Chen, Xingxin Jia, Chengxi Gao, Pengfei Wang, Xingwei Wang, and Jiannong Cao. <i>  IEEE Transactions on Computers (TC), vol. 73, no. 5, pp. 1357-1370. </i> [CCF A] [<A href="https://ieeexplore.ieee.org/abstract/document/10406207" target="_blank">pdf</A>].
 - Human-Intent-Driven Cellular Configuration Generation Using Program Synthesis. <b>Fuliang Li</b>, Chenyang Hei, Jiaxing Shen, Qing Li, and Xingwei Wang. <i> IEEE Journal on Selected Areas in Communications (JSAC), vol. 42, no. 3, pp. 658-668. </i> [CCF A] [<A href="https://ieeexplore.ieee.org/abstract/document/10368062" target="_blank">pdf</A>].
-- Effective Network-Wide Traffic Measurement: A Lightweight Distributed Sketch Deployment. <b>Fuliang Li</b>, Kejun Guo, Jiaxing Shen, and Xingwei Wang. <i> IEEE International Conference on Computer Communications (INFOCOM 2024). </i>  [CCF A] [<A href="https://shenjiaxing.github.io/pdf/effectiveli2023.pdf" target="_blank">pdf</A>].
 - FlowValve+: Multi-queue Packet Scheduling Framework on SoC-based SmartNICs. Shaoke Xi, **Fuliang Li#**, Lingxiang Hu, Xingwei Wang, Kui Ren. <i>  IEEE Transactions on Service Computing (TSC) </i>.  [CCF A]  [<A href="https://ieeexplore.ieee.org/document/10584149" target="_blank">pdf</A>]
-- ConfigTrans: Network Configuration Translation Based on Large Language Models and Constraint Solving. Naigong Zheng, **Fuliang Li#**, Ziming Li, Yu Yang, Yimo Hao, Chenyang Liu, Xingwei Wang. *IEEE International Conference on Network Protocols (ICNP 2024)*.   [CCF B，清华大学A类]
 - Advancing Sketch-based Network Measurement: A General, Fine-Grained, Bit-Adaptive Sliding Window Framework. Kejun Guo, <b>Fuliang Li#</b>, Jiaxing Shen, and Xingwei Wang. <i> IEEE/ACM International Symposium on Quality of Service (IWQoS 2024). </i>  [CCF B] [<A href="https://shenjiaxing.github.io/pdf/2024/advancingguo2024.pdf" target="_blank">pdf</A>].
 - Routing Optimization With Deep Reinforcement Learning in Knowledge Defined Networking. Qiang He, Yu Wang, Xingwei Wang#, Weiqiang Xu, <b>Fuliang Li#</b>, Kaiqi Yang, and Lianbo Ma. <i> IEEE Transactions on Mobile Computing (TMC), vol. 23, no. 2, pp. 1444-1455. </i> [CCF A] [<A href="https://ieeexplore.ieee.org/abstract/document/10012574" target="_blank">pdf</A>].
-- Minder: Faulty Machine Detection for Large-scale Distributed Model Training. Yangtao Deng, Xiang Shi, Zhuo Jiang, Xingjian Zhang, Lei Zhang, Zhang Zhang, Bo Li, Zuquan Song, Hang Zhu, Gaohong Liu, **Fuliang Li**, Shuguang Wang, Haibin Lin, Jianxi Ye, Minlan Yu. *USENIX Symposium on Networked Systems Design and Implementation (NSDI 2025)*.  [CCF A]
-- AutoSketch: Automatic Sketch-Oriented Compiler for Query-driven Network Telemetry. Haifeng Sun, Qun Huang, Jinbo Sun, Wei Wang, Jiaheng Li, **Fuliang Li**, Yungang Bao, Xin Yao, Gong Zhang. *USENIX Symposium on Networked Systems Design and Implementation (NSDI 2024)*.  [CCF A] [<A href="https://www.usenix.org/system/files/nsdi24-sun.pdf" target="_blank">pdf</A>]
 - Server-Initiated Federated Unlearning to Eliminate Impacts of Low-Quality Data. Pengfei Wang, Wei Song, Heng Qi, Changjun Zhou, **Fuliang Li**, Yong Wang, Peng Sun, Qiang Zhang. <i>  IEEE Transactions on Service Computing (TSC) vol. 17, no. 3, pp. 1196-1211</i>.  [CCF A]  [<A href="https://ieeexplore.ieee.org/abstract/document/10440537" target="_blank">pdf</A>]
 
 <h3><strong>2023</strong></h3>

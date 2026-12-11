@@ -60,7 +60,7 @@ Fuliang Li (李福亮), Professor of Northeastern University. I obtained my Bach
 
 - VeriCCL: Verification-Guided Scheduling for Collective Communication. Chenyang Hei, **Fuliang Li#**, Donglin Zheng, Chengxi Gao, Tongrui Liu, Xiuzhu Sha, Haorui Wan, Xingwei Wang. ***ACM SIGPLAN Annual Symposium on Principles and  Practice of Parallel Programming (PPoPP 2027) .*****[CCF A]** 
 
-- Accelerating Stateful Network Applications with Performance Prediction on SoC SmartNICs. Shaoke Xi, Jiaqi Gao#, **Fuliang Li#**, Minlan Yu, Ennan Zhai. The European Conference on Computer Systems (EuroSys 2027). [CCF A]
+- Accelerating Stateful Network Applications with Performance Prediction on SoC SmartNICs. Shaoke Xi, Jiaqi Gao#, **Fuliang Li#**, Minlan Yu, Ennan Zhai. ***The European Conference on Computer Systems (EuroSys 2027)***. [CCF A]
 
 - HeteServe: Taming Resource Inversion for Disaggregated LLM Serving over Heterogeneous GPU Clusters. Chenyang Hei, **Fuliang Li#**, Junhang Li, Qi Liu, Tongrui Liu, Haorui Wan, Peiyan Zou, Yongqian Lu, Xingwei Wang. <i> IEEE International Conference on Computer Communications (INFOCOM 2027). </i> [CCF A]
 
@@ -71,7 +71,7 @@ Fuliang Li (李福亮), Professor of Northeastern University. I obtained my Bach
 - SwiftCF: Toward Efficient Per-Flow Cardinality Measurement via Unpromising Flow Filtering. **Kejun Guo**, Hexuan Yin, Yue Liu, Lingkai Wang, Jiaxing Shen. IEEE International Conference on Computer Communications (INFOCOM 2027). [CCF A]
 
 
-  <h3><strong>2026</strong></h3>
+<h3><strong>2026</strong></h3>
 
 - HeteCCL: Synthesizing Near-Optimal Collective Communication Schedules for Heterogeneous GPU Clusters. Chenyang Hei, **Fuliang Li#**, Jiayi Li, Jiamin Cao, Chengxi Gao, Xiuzhu Sha, Tongrui Liu, Dengke Zhang, Ennan Zhai, Xingwei Wang. ***The USENIX Symposium on Network Systems Design and Implementation  (NSDI 2026).*** **[CCF A，东北大学首篇]** 
 
